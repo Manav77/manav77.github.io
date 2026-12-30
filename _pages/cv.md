@@ -4,4 +4,4 @@ title: CV
 permalink: /cv
 ---
 
-[CV]({{site.url}}/assets/pdf/cv.pdf) (Last updated: September 2026)
+[CV]({{site.url}}/assets/pdf/cv.pdf) (Last updated: December 2026)
